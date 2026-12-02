@@ -1,0 +1,8 @@
+[
+  { "id": "B001", "roomId": "LAB1", "moduleName": "CET2007 Systems Design", "studentCount": 28, "requiredEquipment": ["Computers"], "date": "2027-01-11", "startTime": "09:00:00", "endTime": "11:00:00" },
+  { "id": "B002", "roomId": "LT1", "moduleName": "CET1001 Computing Foundations", "studentCount": 120, "requiredEquipment": ["Projector", "Microphone"], "date": "2027-01-11", "startTime": "10:00:00", "endTime": "12:00:00" },
+  { "id": "B003", "roomId": "R101", "moduleName": "BUS1004 Business Analysis", "studentCount": 25, "requiredEquipment": ["Projector"], "date": "2027-01-12", "startTime": "13:00:00", "endTime": "15:00:00" },
+  { "id": "B004", "roomId": "LAB2", "moduleName": "CET1005 Databases", "studentCount": 18, "requiredEquipment": ["Computers"], "date": "2027-01-12", "startTime": "14:00:00", "endTime": "16:00:00" },
+  { "id": "B005", "roomId": "LT2", "moduleName": "MAT1002 Discrete Maths", "studentCount": 90, "requiredEquipment": ["Whiteboard"], "date": "2027-01-13", "startTime": "09:00:00", "endTime": "11:00:00" },
+  { "id": "B006", "roomId": "R201", "moduleName": "CET3010 Project Supervision", "studentCount": 10, "requiredEquipment": ["Video Conferencing"], "date": "2027-01-14", "startTime": "15:00:00", "endTime": "16:00:00" }
+]

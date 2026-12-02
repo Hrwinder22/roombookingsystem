@@ -1,0 +1,8 @@
+2026-11-22 09:15:20 | Loaded 10 rooms
+2026-11-22 09:15:20 | Loaded 6 bookings
+2026-11-22 09:15:20 | Application started
+2026-11-22 09:15:20 | SEARCH "lab" returned 3 room(s)
+2026-11-22 09:15:20 | SORT rooms by Capacity (largest first)
+2026-11-22 09:15:20 | BOOKING REJECTED LAB1 for CET2007 Demo on 2027-01-11 09:00-10:00: Capacity is 30 but 35 students need a seat. Only 30 workstations are available for 35 students. Already booked for CET2007 Systems Design (09:00-11:00).
+2026-11-22 09:15:20 | BOOKING CREATED B007 LAB3 for CET2007 Demo (35 students) on 2027-01-11 09:30-10:30
+2026-11-22 09:15:20 | Application closed

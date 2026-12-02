@@ -1,0 +1,12 @@
+[
+  { "type": "Standard", "id": "R101", "name": "Rutherford 101", "capacity": 30, "equipment": ["Projector", "Whiteboard"] },
+  { "type": "Standard", "id": "R102", "name": "Rutherford 102", "capacity": 24, "equipment": ["Whiteboard"] },
+  { "type": "Standard", "id": "R103", "name": "Rutherford 103", "capacity": 40, "equipment": ["Projector", "Whiteboard", "Microphone"] },
+  { "type": "Standard", "id": "R201", "name": "Turing Seminar Room", "capacity": 15, "equipment": ["Whiteboard", "Video Conferencing"] },
+  { "type": "ComputerLab", "id": "LAB1", "name": "Babbage Lab", "capacity": 30, "workstations": 30, "equipment": ["Computers", "Projector", "Whiteboard"] },
+  { "type": "ComputerLab", "id": "LAB2", "name": "Lovelace Lab", "capacity": 20, "workstations": 20, "equipment": ["Computers", "Projector"] },
+  { "type": "ComputerLab", "id": "LAB3", "name": "Hopper Lab", "capacity": 40, "workstations": 36, "equipment": ["Computers", "Projector", "Whiteboard"] },
+  { "type": "LectureTheatre", "id": "LT1", "name": "Newton Theatre", "capacity": 150, "equipment": ["Projector", "Microphone", "Recording System"] },
+  { "type": "LectureTheatre", "id": "LT2", "name": "Darwin Theatre", "capacity": 100, "equipment": ["Projector", "Microphone", "Whiteboard"] },
+  { "type": "LectureTheatre", "id": "LT3", "name": "Curie Theatre", "capacity": 200, "equipment": ["Projector", "Microphone", "Recording System", "Hearing Loop"] }
+]
